@@ -1,0 +1,67 @@
+#currency-converter--section {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1rem;
+}
+
+.currency-converter__input {
+  border: none;
+  padding: 0.7rem;
+  border-radius: 8px;
+  font-weight: 700;
+
+  background-color: var(--bg-dark-100);
+}
+.currency-converter__input:focus, .currency-converter__input:hover {
+  outline: 2px solid var(--accent-blue);
+
+}
+.currency-converter__select:first-of-type, 
+.currency-converter__select:last-of-type {
+  background-color: var(--bg-dark-100);
+    grid-row: 2;
+}
+.currency-converter__label:last-of-type,
+.currency-converter__input:last-of-type
+{
+    grid-column: span 2 ;
+}
+
+.currency-converter__result {
+  grid-column: span 2;
+  font-size: 1.4rem;
+}
+
+.currency-converter__label {
+  font-weight: 700;
+  margin-bottom: -12px;
+}
+.currency-converter--start-currency {
+  color: var(--accent-blue);
+}
+.currency-converter__result .currency-converter--target-currency {
+  border: 2px solid var(--accent-green);
+  background-color: var(--accent-green);
+  border-radius: 8px;
+  color: var(--bg-dark-200);
+  padding: 0.5rem;
+}
+.currency-converter--target-currency {
+  color: var(--accent-green);
+}
+
+.currency-converter__select{
+    /* appearance: none; */
+    margin: 0 auto;
+    padding: .5rem;
+    width: max-content;
+    font-weight: 800;
+    cursor: pointer;
+
+
+}
+.currency-converter__select:focus, 
+.currency-converter__select:hover {
+    outline: 2px solid var(--accent-blue);
+    border: none;
+}

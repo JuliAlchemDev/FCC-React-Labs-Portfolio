@@ -1,0 +1,49 @@
+.mood-board {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.mood-board-heading {
+  font-size: 2.5rem;
+  color: rgba(255, 255, 255, 0.87);
+  grid-column: span 2;
+}
+
+.mood-board-item {
+  border-radius: 10px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-evenly;
+  color: #fff;
+  border: 2px solid var(--text);
+
+  text-align: center;
+  height: 250px;
+  opacity: 0.8;
+  transition: opacity 300ms, transform 500ms ease-in-out;
+}
+.mood-board-item:hover {
+  opacity: 1;
+  transform: scale(1.07);
+  cursor: pointer;
+}
+
+.mood-board-image {
+  border-radius: 5px;
+  padding: 1rem;
+  width: 180px;
+  height: 150px;
+  object-fit: cover;
+  border: 3px solid var(--text);
+
+  background: var(--text);
+  box-shadow: inset 5px 5px 10px #bebebe, inset -5px -5px 10px #ffffff;
+}
+
+.mood-board-text {
+  font-size: 1.2rem;
+  font-weight: 900;
+  color: var(--bg-neutral-200);
+}

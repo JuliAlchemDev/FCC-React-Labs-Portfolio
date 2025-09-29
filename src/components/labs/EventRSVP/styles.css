@@ -1,0 +1,92 @@
+.rsvp-form {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 0.5rem;
+  border: 0.5rem solid var(--bg-dark-100);
+  border-radius: 8px;
+  padding: 1rem 3rem;
+  min-width: 500px;
+}
+.rsvp-form__label {
+  grid-column: span 2;
+  text-align: start;
+  font-weight: 700;
+  margin-bottom: -8px;
+}
+.rsvp-form__input {
+  background: var(--bg-dark-100);
+  color: var(--accent-blue);
+
+  border: 0;
+  padding: 0.7rem;
+  border-radius: 8px;
+  grid-column: span 2;
+  font-weight: 900;
+}
+
+.rsvp-form__input[type="checkbox"] {
+  appearance: none;
+  width: 25px;
+  height: 25px;
+  border-radius: 6px;
+
+  background-color: var(--bg-dark-100);
+
+  cursor: pointer;
+  position: relative;
+}
+.rsvp-form__input[type="checkbox"]:checked,
+.rsvp-form__input[type="checkbox"]:hover,
+.rsvp-form__input:hover {
+  border: 2px solid var(--accent-blue);
+}
+.rsvp-form__input[type="checkbox"]:checked:after {
+  content: "✓";
+  position: absolute;
+  top: -100%;
+  left: -30%;
+  font-size: 45px;
+  color: var(--accent-blue);
+}
+
+.rsvp-form__input:focus {
+  outline: 2px solid var(--accent-blue);
+}
+
+.rsvp-form__label:nth-child(9) {
+  text-align: center;
+}
+.rsvp-form__input:nth-child(10) {
+  justify-self: center;
+}
+
+.rsvp-form__button {
+  display: inline-block;
+  margin: 0 auto;
+  width: max-content;
+  grid-column: span 2;
+  cursor: pointer;
+  margin-top: 0.5rem;
+  border: 2px solid var(--text);
+  padding: 1rem;
+  font-weight: 900;
+  font-size: 1rem;
+  background: var(--bg-neutral-200);
+}
+
+.rsvp-form__button:hover {
+  color: var(--bg-neutral-200);
+  background: var(--text);
+}
+
+.rsvp-form--submitted {
+  margin-top: 20px;
+  border-radius: 20px;
+  padding: 3rem;
+  background: #0a0a21;
+  box-shadow: inset 10px -10px 20px #09091c, inset -10px 10px 20px #0c0c26;
+}
+
+.rsvp-form--submitted h3 {
+  color: var(--accent-green);
+}

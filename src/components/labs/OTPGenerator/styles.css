@@ -1,0 +1,46 @@
+#otp-display {
+  color: var(--accent-green);
+  font-family: "Courier New", Courier, monospace;
+  font-weight: 600;
+  font-size: 1.4rem;
+
+  padding: 0 2rem;
+}
+.otp-digit {
+  color: var(--bg-dark-200);
+  background: var(--accent-green);
+  font-weight: 900;
+  font-size: 2.2rem;
+  padding: 0.7rem;
+  margin: 0 0.5rem;
+  font-family: "Courier New", Courier, monospace;
+  border-radius: 6px;
+}
+
+#otp-timer {
+  color: var(--accent-blue);
+  font-family: "Courier New", Courier, monospace;
+  font-size: 1.1rem;
+  font-style: italic;
+  font-weight: 600;
+  margin-top: 0.3rem;
+  opacity: 0.5;
+}
+#generate-otp-button {
+  display: inline-block;
+  margin: 0 auto;
+  margin-top: 0.5rem;
+  padding: 1rem;
+  width: max-content;
+  cursor: pointer;
+
+  background: var(--bg-neutral-200);
+  border: 2px solid var(--text);
+
+  font-size: 1rem;
+  font-weight: 900;
+}
+#generate-otp-button:hover {
+  color: var(--bg-neutral-200);
+  background: var(--text);
+}

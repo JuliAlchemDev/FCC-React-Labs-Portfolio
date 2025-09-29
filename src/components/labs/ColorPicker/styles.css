@@ -1,0 +1,35 @@
+ section#color-picker-container {
+    border: 7px solid var(--bg-dark-200);
+    background-color: var(--bg-dark-100);
+    height: 300px;
+    width: 300px;
+    display: grid;
+    justify-items: center;
+    align-content: center;
+    gap: 1rem;
+  
+    padding: 1rem;
+   
+    outline: 10px solid var(--bg-dark-100);
+    outline-style: dashed;
+
+ }
+ p#color-picker-text {
+    font-size: 1.1rem;
+    font-weight: 900;
+    background: var(--bg-dark-200);
+    padding: 0.5rem;
+ }
+input#color-input {
+    height: 50px;
+    width: 50px;
+    border: 4px dotted var(--bg-dark-100);
+    border-radius: .5rem;
+    cursor: pointer;
+    background: transparent;
+   
+}     
+
+        
+          
+       
